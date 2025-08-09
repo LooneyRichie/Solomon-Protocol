@@ -1,0 +1,72 @@
+/* Custom styles for Solomon Protocol mythic UI */
+body {
+  background: linear-gradient(135deg, #222 60%, #005566 100%);
+  color: #fff;
+  font-family: 'Montserrat', 'Segoe UI', Arial, sans-serif;
+  margin: 0;
+  min-height: 100vh;
+}
+
+h1 {
+  font-size: 2.5rem;
+  letter-spacing: 2px;
+  text-shadow: 0 2px 8px #005566;
+  margin-bottom: 2rem;
+}
+
+.job-card {
+  background: linear-gradient(120deg, #222 60%, #005566 100%);
+  border-radius: 2rem;
+  box-shadow: 0 0 32px #00ffcc88;
+  padding: 2.5rem;
+  border: 3px solid #00ffcc;
+  position: relative;
+  overflow: hidden;
+  min-height: 320px;
+  margin-bottom: 2rem;
+}
+
+.archetype {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  background: #222;
+  color: #00ffcc;
+  border: 2px solid #00ffcc;
+  border-radius: 1rem;
+  padding: 0.4rem 1rem;
+  font-weight: bold;
+  font-size: 1.05rem;
+  box-shadow: none;
+  opacity: 0.7;
+  margin-right: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+.archetype.yes {
+  background: #00ffcc;
+  color: #222;
+  box-shadow: 0 0 12px #00ffcc;
+  opacity: 1;
+}
+
+.risk-status {
+  background: linear-gradient(to right, #ff0000, #880000);
+  border-radius: 1rem;
+  padding: 0.2rem 0.7rem;
+  border: 2px dashed #ffcccb;
+  box-shadow: 0 0 8px #ff000088;
+  color: #ffcccb;
+  font-weight: bold;
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  font-size: 1.2rem;
+  text-shadow: 0 2px 8px #880000;
+}
+
+footer {
+  margin-top: 3rem;
+  text-align: center;
+  color: #ffcccb;
+  font-size: 1.1rem;
+}
